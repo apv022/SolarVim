@@ -32,3 +32,8 @@ On a Rayconfig desktop this is already installed, `nvim` already means solarvim,
 `Space ?` (or `:Keys`) opens the cheat sheet. It is generated from the same table that creates the mappings, so it can't go stale. From a shell: `ray keys vim`.
 
 Per-machine tweaks go in `~/.config/solarvim/local.lua` (gitignored).
+
+## License
+
+solarvim is licensed under the [GNU Affero General Public License v3.0](LICENSE)
+(AGPL-3.0).
